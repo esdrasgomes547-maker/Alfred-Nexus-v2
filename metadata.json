@@ -1,0 +1,6 @@
+{
+  "name": "Alfred Nexus",
+  "description": "Framework Multi-Agente Multimodal 100% Local e Gratuito em Python com orquestração inteligente, RAG, auto-verificação e busca web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
